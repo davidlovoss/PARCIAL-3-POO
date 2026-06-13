@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Misión Resta</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Misión Resta</h1>
+
+      <p>
+        Aprende a restar resolviendo ejercicios con números, formas y gráficas de cinta.
+        Escribe tu nombre, selecciona un nivel y gana puntos.
+      </p>
+
+      <label for="nombre">Nombre del jugador:</label>
+      <input type="text" id="nombre" placeholder="Escribe tu nombre" />
+
+      <label for="nivel">Nivel del juego:</label>
+      <select id="nivel">
+        <option value="facil">Fácil: recordemos la resta</option>
+        <option value="medio">Medio: restas prestando</option>
+        <option value="dificil">Difícil: restas de tres cifras</option>
+        <option value="cinta">Gráfica de cinta</option>
+      </select>
+
+      <button id="btnIniciar">Iniciar juego</button>
+    </section>
+
+    <section class="card">
+      <h2>Ejercicio</h2>
+
+      <p id="pregunta">Presiona iniciar para comenzar.</p>
+
+      <input type="number" id="respuesta" placeholder="Escribe tu respuesta" />
+
+      <button id="btnResponder">Responder</button>
+
+      <p id="mensaje"></p>
+
+      <p>Puntos: <span id="puntos">0</span></p>
+      <p>Ejercicio: <span id="contador">0</span>/5</p>
+      <p>Tiempo: <span id="tiempo">0</span> segundos</p>
+    </section>
+
+    <section class="card">
+      <h2>Ranking</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Jugador</th>
+            <th>Puntos</th>
+            <th>Tiempo</th>
+            <th>Nivel</th>
+          </tr>
+        </thead>
+
+        <tbody id="ranking"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
